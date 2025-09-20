@@ -67,5 +67,12 @@ df <- data.frame(
 df
 ```
 
+Calculate the mean of variables.
 
+```{r echo=FALSE, results='hide'}
+normal_mean <- mean(df %>% pull(normal))
+logical_mean <- mean(df %>% pull(logical))
+char_mean <- mean(df %>% pull(char))
+factor_mean <- mean(df %>% pull(factor))
+```
 
