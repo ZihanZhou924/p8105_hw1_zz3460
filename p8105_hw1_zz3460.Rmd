@@ -44,3 +44,6 @@ Save it!
 ```{r}
 ggsave("temp_vs_time_hour_scatterplot.png", width = 8, height = 6)
 ```
+
+Description:
+  From Jan 1 to Jan 14, the overall temperature tends to increase, from 25 to about 50. Higher humidity values often appear when temperatures are above 40, while lower humidity is more common at 30-40. Within each day, there is a day-night cycle of temperature fluctuation. Around Jan 13–14, there is a clear increase in both temperature and humidity.
