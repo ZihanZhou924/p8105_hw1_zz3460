@@ -1,0 +1,7 @@
+---
+title: "p8105_hw1_zz3460"
+author: "Zihan Zhou"
+date: "2025-09-20"
+output: github_document
+---
+
