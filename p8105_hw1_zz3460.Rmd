@@ -76,3 +76,10 @@ char_mean <- mean(df %>% pull(char))
 factor_mean <- mean(df %>% pull(factor))
 ```
 
+The mean of normal is `r normal_mean` and logical is `r logical_mean`, while it fails to calculate the mean of char and factor. So we need to turn them to numeric.
+
+```{r results='hide'} 
+as.numeric(factor(char_vec))
+as.numeric(factor_vec)
+```
+
