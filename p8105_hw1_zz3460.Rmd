@@ -83,3 +83,4 @@ as.numeric(factor(char_vec))
 as.numeric(factor_vec)
 ```
 
+For characters, we need to turn them to numeric, and factors already have internal codes, so we can directly apply the as.numeric() function.
