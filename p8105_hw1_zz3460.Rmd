@@ -17,3 +17,16 @@ library(ggplot2)
 data("early_january_weather")
 ```
 
+Below is the summary of the dataset, including names and values of important variables. It has `r nrow(early_january_weather)` rows and `r ncol(early_january_weather)` columns. 
+
+```{r}
+summary(early_january_weather)
+```
+
+Here is some head data.
+
+```{r}
+head(early_january_weather)
+```
+
+The mean temperature is `r mean(early_january_weather$temp, na.rm = TRUE)` °F.
